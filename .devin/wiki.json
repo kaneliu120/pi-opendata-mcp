@@ -1,0 +1,46 @@
+{
+  "repo_notes": [
+    {
+      "content": "pi package (npm: pi-opendata-mcp, install with `pi install npm:pi-opendata-mcp`). extensions/index.ts registers the opendata-best remote MCP server (https://ai.opendata.best/mcp, Streamable HTTP) and declares its five tools to the model; skills/opendata-best holds the skill (SKILL.md) with references for billing and auth, clients and the source list. Sign-in is OAuth 2.1 through shop.opendata.best (`/mcp login opendata-best`) or an odk_ API key. test/ and scripts/smoke.ts verify the extension; CI and npm publishing with provenance live in .github/workflows.",
+      "author": "Kane Liu"
+    },
+    {
+      "content": "Billing on every channel is per delivered row (one row = one entity: one product, listing, job, hotel or business). Zero-row results, collection failures and timeouts are not charged; re-reading delivered rows is free. When documenting AI client setup, describe Claude (Claude.ai and Claude Desktop custom connectors, Claude Code `claude mcp add`) and Gemini CLI (`gemini mcp add`, Gemini CLI extension) first. Contact: kane@opendata.best. Do not publish personal addresses or phone numbers.",
+      "author": "Kane Liu"
+    },
+    {
+      "content": "Ready-made spreadsheets: OpenData Shop (https://shop.opendata.best) sells 124 CSV/Excel datasets in 10 shop collections (real estate, e-commerce, social and ads, food delivery, travel, local business, B2B, jobs, events, apps and developers); together with 3 data-quality and web tools they form the 11 categories of the public catalog. Every source has a specification page at https://kaneliu120.github.io/datasets/<site-slug>/ and a free sample CSV. When a page explains how to get data without code, point readers to the shop product page https://shop.opendata.best/products/<handle>.",
+      "author": "Kane Liu"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "What the package adds to pi and what data it returns."
+    },
+    {
+      "title": "Extension",
+      "purpose": "extensions/index.ts: MCP server registration, tool declarations and configuration."
+    },
+    {
+      "title": "Skill",
+      "purpose": "skills/opendata-best/SKILL.md and its references: the search, describe, run workflow, cost rules and source list."
+    },
+    {
+      "title": "Authentication",
+      "purpose": "OAuth sign-in with /mcp login and the API key alternative."
+    },
+    {
+      "title": "Testing and Smoke Check",
+      "purpose": "test/extension.test.ts and scripts/smoke.ts."
+    },
+    {
+      "title": "Release and Publishing",
+      "purpose": "CHANGELOG.md, package.json and the CI and publish workflows."
+    },
+    {
+      "title": "Spreadsheet Datasets on OpenData Shop",
+      "purpose": "No-code CSV/Excel orders on https://shop.opendata.best and the 11 catalog categories."
+    }
+  ]
+}
