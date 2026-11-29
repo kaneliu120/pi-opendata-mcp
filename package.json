@@ -1,0 +1,55 @@
+{
+  "name": "pi-opendata-mcp",
+  "version": "1.0.0",
+  "description": "pi package for OpenData Best: live structured data from 114 public websites through one remote MCP server, plus a skill that teaches the workflow.",
+  "type": "module",
+  "license": "MIT",
+  "author": "OpenData Best <kane@opendata.best>",
+  "homepage": "https://ai.opendata.best",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaneliu120/pi-opendata-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaneliu120/pi-opendata-mcp/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "mcp",
+    "opendata",
+    "web-data"
+  ],
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": ["./extensions/index.ts"],
+    "skills": ["./skills"]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "check": "npm run typecheck && npm test && npm pack --dry-run"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
