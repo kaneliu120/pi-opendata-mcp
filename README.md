@@ -67,4 +67,6 @@ and lists the server's tools (Node 22.19 or later).
 
 Source for the server catalog and other clients: https://github.com/kaneliu120/opendata-best-mcp
 
-MIT licensed.
+MIT licensed (see `LICENSE`). The license covers this package only; the OpenData Best service itself
+(https://ai.opendata.best) is a commercial hosted service governed by its terms at
+https://shop.opendata.best/pages/terms.
