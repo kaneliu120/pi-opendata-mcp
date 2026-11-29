@@ -1,5 +1,7 @@
 # pi-opendata-mcp
 
+[![GitHub Wiki](https://img.shields.io/badge/docs-GitHub%20Wiki-0969da)](https://github.com/kaneliu120/pi-opendata-mcp/wiki) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/kaneliu120/pi-opendata-mcp)
+
 [pi](https://pi.dev) package for [OpenData Best](https://ai.opendata.best): ask pi for live product
 prices, hotel rates, flights, job postings, property listings, restaurant menus, events or Google Maps
 places, and get structured rows from 114 public websites through one remote MCP server.
