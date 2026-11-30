@@ -1,6 +1,6 @@
 ---
 name: opendata-best
-description: Collect live, structured public web data through the OpenData Best MCP server (114 sources across ecommerce, travel, jobs, real estate, food delivery, events, local businesses, app stores and more). Use when the user wants current product prices or listings from marketplaces such as Amazon, eBay, Walmart or Shopee; hotel and rental prices from Booking, Airbnb or Agoda; job postings from Indeed or Glassdoor; property listings from Zillow, Rightmove or Idealista; restaurants and menus from DoorDash or Uber Eats; event tickets; Google Maps places; or reviews, and wants the result as rows or a table rather than a web search summary. Also use when the user asks how to connect opendata.best to their coding agent.
+description: Collect or search live public web data from overseas ecommerce, real estate, jobs, local services and travel sites through the OpenData Best MCP server (114 sources), returned as structured rows. Use when the user needs product prices or listings (Amazon, eBay, Walmart, Shopee), property listings (Zillow, Rightmove, Idealista), job postings (Indeed, Glassdoor), local businesses and services (Google Maps places, Yelp, DoorDash, Uber Eats), hotel or rental prices (Booking, Airbnb, Agoda), events or reviews, and wants a table rather than a web search summary. Also use when the user asks how to connect opendata.best to their coding agent.
 license: MIT
 metadata:
   homepage: https://ai.opendata.best
