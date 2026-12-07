@@ -6,8 +6,8 @@
 
 [pi](https://pi.dev) package for [OpenData Best](https://ai.opendata.best): ask pi for live product
 prices, hotel rates, flights, job postings, property listings, restaurant menus, events or Google Maps
-places, and get structured rows from 181 public data sources (321 endpoints in December 2026;
-live list at https://ai.opendata.best/packs) through one remote MCP server.
+places, and get structured rows from public web data sources through one remote MCP server
+(live list: https://ai.opendata.best/packs).
 
 ```bash
 pi install npm:pi-opendata-mcp

@@ -4,7 +4,7 @@
 
 | Endpoint | Auth | Tools |
 |---|---|---|
-| `https://ai.opendata.best/mcp` | OAuth 2.1 sign-in or API key | `search_sources`, `describe_source`, `run_extraction`, `get_job_results`, `get_account_usage` across all 114 sources |
+| `https://ai.opendata.best/mcp` | OAuth 2.1 sign-in or API key | `search_sources`, `describe_source`, `run_extraction`, `get_job_results`, `get_account_usage` across all current sources |
 | `https://ai.opendata.best/public/mcp` | none | the same tool names for catalog browsing without an account; collection runs need a signed-in account |
 | `https://ai.opendata.best/pack/<vertical>/mcp` | OAuth or API key | one concrete tool per endpoint for a single vertical (`GET https://ai.opendata.best/packs` lists them) |
 | `https://ai.opendata.best/s/<site>/mcp` | OAuth or API key | concrete tools of one source, for clients that prefer a small fixed tool set |

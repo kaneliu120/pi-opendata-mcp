@@ -4,7 +4,7 @@ export const SERVER_NAME = "opendata-best";
 export const DEFAULT_URL = "https://ai.opendata.best/mcp";
 
 const DESCRIPTION =
-	"Live structured data from 114 public websites (products, prices, hotels, flights, jobs, property, " +
+	"Live structured data from public websites (products, prices, hotels, flights, jobs, property, " +
 	"restaurants, events, local businesses): search_sources, describe_source, run_extraction, " +
 	"get_job_results, get_account_usage. Collection is billed per delivered row.";
 
