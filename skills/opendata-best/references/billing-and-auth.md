@@ -24,9 +24,10 @@ All endpoints speak MCP over Streamable HTTP and are stateless (no session affin
 ## Billing
 
 - Rows are priced per source in micro-USD; the default is 5000 (US$0.005) per row.
-- On dispatch the service holds `rows × price` from the wallet; it captures only rows actually
+- On dispatch the service holds `rows × price` from the OpenData balance; it captures only rows actually
   delivered and releases the rest when the job ends.
 - Never charged: zero-row results, collection failures, upstream timeouts, re-reads of rows already
   delivered.
-- New accounts get a small trial credit. Top up at https://shop.opendata.best.
+- New accounts can claim a US$1 free credit once on the Balance page (verified email needed).
+  Top up at https://shop.opendata.best/pages/account/balance. The same balance also pays for shop orders.
 - Safety limits per account: 3 concurrent jobs, 2,000 delivered or reserved rows per 24 hours.

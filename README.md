@@ -46,8 +46,9 @@ An `opendata-best` entry in your own `mcp.json` takes precedence over the extens
 ## Cost
 
 Catalog tools are free. `run_extraction` and `get_job_results` are billed per delivered row from your
-prepaid wallet (US$0.005 per row by default, at most 20 rows per call); zero rows, failures and
-timeouts are free. New accounts include a small trial credit. `get_account_usage` shows the balance.
+prepaid OpenData balance (US$0.005 per row by default, at most 20 rows per call); zero rows,
+failures and timeouts are free. New accounts can claim a US$1 free credit once on the
+[Balance page](https://shop.opendata.best/pages/account/balance). `get_account_usage` shows the balance.
 
 ## What runs on your machine
 

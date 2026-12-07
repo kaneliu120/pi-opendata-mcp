@@ -12,11 +12,12 @@ metadata:
 
 OpenData Best is a remote MCP server that runs a collection job on a public website and returns
 one row per entity (one product, one listing, one job, one review). Each call reaches the live site,
-so results are current. Billing is per delivered row from the user's prepaid wallet.
+so results are current. Billing is per delivered row from the user's prepaid OpenData balance.
 
 - Main server (sign-in or API key): `https://ai.opendata.best/mcp`
 - Free catalog browsing, no account: `https://ai.opendata.best/public/mcp`
-- Account, wallet and API keys: https://shop.opendata.best
+- API keys: https://shop.opendata.best/pages/account/ai
+- Balance and top-ups: https://shop.opendata.best/pages/account/balance
 
 ## Check the connection first
 
@@ -56,7 +57,7 @@ Look for the OpenData tools in your tool list: `search_sources`, `describe_sourc
   `describe_source`. Zero-row results, failures and timeouts are never charged.
 - Ask the user before any run likely to exceed about 100 rows or US$0.50, and before repeating a
   large job. `maxResults` caps the rows (and the charge) of one call.
-- `get_account_usage` shows the wallet balance, held amount and rows delivered in the last 24 hours.
+- `get_account_usage` shows the OpenData balance, held amount and rows delivered in the last 24 hours.
   Call it when a run fails for balance reasons or when the user asks about spend.
 - Per-account safety limits: at most 3 concurrent jobs and 2,000 delivered or reserved rows per
   24 hours across all sources.
