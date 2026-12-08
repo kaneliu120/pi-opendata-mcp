@@ -1,4 +1,4 @@
-# Connect OpenData Best to your agent
+# Connect OpenData Shop to your agent
 
 Server URL: `https://ai.opendata.best/mcp` (Streamable HTTP). Clients with MCP OAuth support only
 need the URL: the first connection opens a sign-in page at shop.opendata.best. Clients without
@@ -98,6 +98,13 @@ Without an `Authorization` header Zed runs the MCP OAuth sign-in.
 
 **Goose**: `goose configure` → Add Extension → Remote Extension (Streamable HTTP) →
 URL `https://ai.opendata.best/mcp`.
+
+**Open WebUI** (v0.6.31 or later, admin account): Settings → Integrations → External Tool
+Servers → **+ Add Connection**. Set Type to **MCP (Streamable HTTP)**, Server URL to
+`https://ai.opendata.best/mcp`, and Auth to **OAuth 2.1** (sign in at shop.opendata.best) or
+**Bearer** with your API key. Save, then use **Access** to choose which users or groups get the
+tools. For catalog browsing with no account, use `https://ai.opendata.best/public/mcp` with Auth
+set to **None**.
 
 **Command Code**
 ```bash

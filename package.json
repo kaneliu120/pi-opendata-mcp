@@ -1,10 +1,10 @@
 {
   "name": "pi-opendata-mcp",
   "version": "1.0.2",
-  "description": "pi package for OpenData Best: live structured data from public websites through one remote MCP server, plus a skill that teaches the workflow.",
+  "description": "pi package for OpenData Shop: live structured data from public websites through one remote MCP server, plus a skill that teaches the workflow.",
   "type": "module",
   "license": "MIT",
-  "author": "OpenData Best <kane@opendata.best>",
+  "author": "OpenData Shop <kane@opendata.best>",
   "homepage": "https://ai.opendata.best",
   "repository": {
     "type": "git",

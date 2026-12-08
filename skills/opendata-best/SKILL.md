@@ -1,6 +1,6 @@
 ---
 name: opendata-best
-description: Collect or search live public web data from overseas ecommerce, real estate, jobs, local services and travel sites through the OpenData Best MCP server, returned as structured rows. Use when the user needs product prices or listings (Amazon, eBay, Walmart, Shopee), property listings (Zillow, Rightmove, Idealista), job postings (Indeed, Glassdoor), local businesses and services (Google Maps places, Yelp, DoorDash, Uber Eats), hotel or rental prices (Booking, Airbnb, Agoda), events or reviews, and wants a table rather than a web search summary. Also use when the user asks how to connect opendata.best to their coding agent.
+description: Collect or search live public web data from overseas ecommerce, real estate, jobs, local services and travel sites through the OpenData Shop MCP server, returned as structured rows. Use when the user needs product prices or listings (Amazon, eBay, Walmart, Shopee), property listings (Zillow, Rightmove, Idealista), job postings (Indeed, Glassdoor), local businesses and services (Google Maps places, Yelp, DoorDash, Uber Eats), hotel or rental prices (Booking, Airbnb, Agoda), events or reviews, and wants a table rather than a web search summary. Also use when the user asks how to connect opendata.best to their coding agent.
 license: MIT
 metadata:
   homepage: https://ai.opendata.best
@@ -8,9 +8,9 @@ metadata:
   mcp-url: https://ai.opendata.best/mcp
 ---
 
-# OpenData Best: live web data as rows
+# OpenData Shop: live web data as rows
 
-OpenData Best is a remote MCP server that runs a collection job on a public website and returns
+OpenData Shop is a remote MCP server that runs a collection job on a public website and returns
 one row per entity (one product, one listing, one job, one review). Each call reaches the live site,
 so results are current. Billing is per delivered row from the user's prepaid OpenData balance.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2] - 2026-12-08
+
+- The brand name is now OpenData Shop: package description, author name and the bundled
+  `opendata-best` skill. The package name, the `opendata-best` server id and all URLs are unchanged.
+- Skill text: source counts point to the live list at https://ai.opendata.best/packs, and billing
+  is described as the prepaid OpenData balance with the Balance page for top-ups.
+
 ## [1.0.1] - 2026-11-30
 
 - Update the `opendata-best` skill to the current upstream copy (opendata-best-mcp
