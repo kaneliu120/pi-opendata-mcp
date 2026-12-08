@@ -18,8 +18,14 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
+      # npm trusted publishing (OIDC, no token) needs npm 11.5.1 or later.
+      - run: npm install -g npm@latest
       - run: npm ci
       - run: npm run check
-      - run: npm publish --provenance --access public
+      # Uses npm trusted publishing when it is configured for this repository and workflow;
+      # otherwise falls back to the NPM_TOKEN secret.
+      - run: |
+          [ -n "$NPM_TOKEN" ] && npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
+          npm publish --provenance --access public
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
