@@ -4,7 +4,7 @@
 
 **All 127 Actors and Workers on every channel:** [docs/ACTORS_AND_CHANNELS.md](docs/ACTORS_AND_CHANNELS.md) · [Apify Store](https://apify.com/lentic_clockss) · [API.market store](https://api.market/store/opendata-best) · [Actor wiki directory](https://kaneliu120.github.io/wiki/apify-actors/)
 
-[pi](https://pi.dev) package for [OpenData Best](https://ai.opendata.best): ask pi for live product
+[pi](https://pi.dev) package for [OpenData Shop](https://ai.opendata.best): ask pi for live product
 prices, hotel rates, flights, job postings, property listings, restaurant menus, events or Google Maps
 places, and get structured rows from public web data sources through one remote MCP server
 (live list: https://ai.opendata.best/packs).
@@ -71,6 +71,6 @@ and lists the server's tools (Node 22.19 or later).
 
 Source for the server catalog and other clients: https://github.com/kaneliu120/opendata-best-mcp
 
-MIT licensed (see `LICENSE`). The license covers this package only; the OpenData Best service itself
+MIT licensed (see `LICENSE`). The license covers this package only; the OpenData Shop service itself
 (https://ai.opendata.best) is a commercial hosted service governed by its terms at
 https://shop.opendata.best/pages/terms.
