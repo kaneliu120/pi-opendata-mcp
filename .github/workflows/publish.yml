@@ -25,7 +25,7 @@ jobs:
       # Uses npm trusted publishing when it is configured for this repository and workflow;
       # otherwise falls back to the NPM_TOKEN secret.
       - run: |
-          [ -n "$NPM_TOKEN" ] && npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
+          if [ -n "$NPM_TOKEN" ]; then npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"; else npm config delete //registry.npmjs.org/:_authToken || true; fi
           npm publish --provenance --access public
         env:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
