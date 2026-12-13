@@ -1,6 +1,6 @@
 {
   "name": "pi-opendata-mcp",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "pi package for OpenData Shop: live structured data from public websites through one remote MCP server, plus a skill that teaches the workflow.",
   "type": "module",
   "license": "MIT",
@@ -27,8 +27,12 @@
     "LICENSE"
   ],
   "pi": {
-    "extensions": ["./extensions/index.ts"],
-    "skills": ["./skills"]
+    "extensions": [
+      "./extensions/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
